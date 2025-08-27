@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XV Emilly Rodrigues</title>
+<style>
+body {
+margin: 0;
+font-family: 'Georgia', serif;
+background: linear-gradient(135deg, #0d1b57, #1a3a8a);
+color: #f0f0f0;
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+padding: 10px;
+}
+
+.container {
+position: relative;
+background: rgba(13, 27, 87, 0.85);
+border: 6px solid silver;
+border-radius: 20px;
+padding: 40px 20px;
+max-width: 600px;
+width: 100%;
+text-align: center;
+box-shadow: 0 0 25px rgba(192,192,192,0.9);
+}
+
+h1 {
+font-size: 2.5em;
+margin-bottom: 10px;
+color: #c0c0c0; /* prata */
+text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+h2 {
+margin: 0;
+font-weight: normal;
+font-size: 1.3em;
+color: #e0e0e0;
+}
+
+p {
+margin-top: 15px;
+font-size: 1.1em;
+color: #dcdcdc;
+line-height: 1.5em;
+}
+
+.btn {
+display: block;
+margin: 15px auto;
+padding: 15px;
+font-size: 1.1em;
+font-weight: bold;
+color: #0d1b57;
+background: linear-gradient(135deg, #c0c0c0, #f5f5f5);
+border-radius: 40px;
+text-decoration: none;
+box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+transition: 0.3s;
+max-width: 300px;
+}
+
+.btn:hover {
+background: linear-gradient(135deg, #a9a9a9, #ffffff);
+transform: scale(1.05);
+}
+
+footer {
+margin-top: 30px;
+font-size: 1em;
+color: #c0c0c0;
+}
+
+/* Brilhos prateados */
+.sparkle {
+position: absolute;
+width: 6px;
+height: 6px;
+background: #e0e0e0;
+border-radius: 50%;
+animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+0% { transform: scale(0) translateY(0); opacity: 1; }
+50% { transform: scale(1.5) translateY(-20px); opacity: 0.6; }
+100% { transform: scale(0) translateY(0); opacity: 0; }
+}
+
+/* Ajustes para celular */
+@media (max-width: 480px) {
+h1 { font-size: 2em; }
+h2 { font-size: 1.1em; }
+p { font-size: 1em; }
+.btn { font-size: 1em; padding: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>💙✨ Meus 15 Anos ✨💙</h1>
+<h2>Você é meu convidado especial</h2>
+<p><strong>Data:</strong> 22 de Novembro de 2025<br>
+<strong>Local:</strong> Chacara dos Palmeiras - 15h as 22h</p>
+
+<!-- Botões interativos -->
+<a class="btn" href="https://maps.app.goo.gl/FNp3UYfVV39N2SvY6" target="_blank">📍 Como Chegar</a>
+<a class="btn" href="https://wa.me/5511947241093?text=Confirmo+presença!" target="_blank">✅ Confirmar Presença</a>
+<a class="btn" href="https://youtu.be/JBmk0veCCKI?si=z6V2JshGHdWbq8sT" target="_blank">🎶 Playlist da Festa</a>
+
+<!-- Música de fundo -->
+<audio autoplay loop>
+<source src="https://youtu.be/JBmk0veCCKI?si=z6V2JshGHdWbq8sT" type="audio/mpeg">
+</audio>
+
+<footer>
+Conto com sua presença para celebrar este momento mágico 👑💙✨
+</footer>
+
+<!-- Efeitos de brilhinhos -->
+<div class="sparkle" style="top:10%; left:15%; animation-delay:0s;"></div>
+<div class="sparkle" style="top:25%; left:80%; animation-delay:1s;"></div>
+<div class="sparkle" style="top:60%; left:50%; animation-delay:1.5s;"></div>
+<div class="sparkle" style="top:85%; left:30%; animation-delay:2s;"></div>
+</div>
+</body>
+</html>
